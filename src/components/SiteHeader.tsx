@@ -5,8 +5,9 @@ import { site } from '../lib/site'
 const links = [
   { to: '/work', label: 'Work', n: '01' },
   { to: '/gallery', label: 'Gallery', n: '02' },
-  { to: '/about', label: 'About', n: '03' },
-  { to: '/contact', label: 'Contact', n: '04' },
+  { to: '/pricing', label: 'Pricing', n: '03' },
+  { to: '/about', label: 'About', n: '04' },
+  { to: '/contact', label: 'Contact', n: '05' },
 ] as const
 
 export function SiteHeader() {
